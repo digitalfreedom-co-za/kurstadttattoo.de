@@ -87,7 +87,7 @@ export const operator = {
  */
 export const hostingProcessor = {
   name: 'DigitalFreedom Global LLC',
-  address: '30 N Gould St, Ste N, Sheridan, WY 82801, USA',
+  address: '30 N Gould St #71930, Sheridan, WY 82801, USA',
 } as const;
 
 /**
