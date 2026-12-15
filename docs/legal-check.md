@@ -77,3 +77,7 @@ Result legend: OK, deviation (with ticket), n/a (does not apply, with reason).
 ## Tickets
 
 #29, #30, #31, #32, #33, #34, #35, #36, #37, #38, #39, #40. None of them is fixed in this PR.
+
+## Migrated source records
+
+The [historical booking configuration](legal/historical-configuration.md) preserves the central legal record of 18 November 2026, its studio-calendar transition checklist and the limits of the source check on 15 December 2026. It does not update the compliance results above.
